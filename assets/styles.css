@@ -504,6 +504,7 @@ details.more[open] summary::before { transform: rotate(90deg); }
 .pro-band::after {
   content: ""; position: absolute; right: -80px; top: -100px; width: 380px; height: 380px;
   border-radius: 50%; background: radial-gradient(circle, rgba(124, 92, 246, .55), transparent 65%);
+  pointer-events: none; /* 장식 레이어가 가격 박스·버튼 클릭을 막지 않도록 */
 }
 .pro-inner { position: relative; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, .7fr); gap: 28px; padding: 30px; align-items: center; }
 .pro-band h2 { font-size: 26px; letter-spacing: -0.035em; }
