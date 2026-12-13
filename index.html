@@ -1,0 +1,649 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>셀러메이트 | 스마트스토어·쿠팡 실마진 계산기 · 상품명 SEO · 상세페이지 카피</title>
+<meta name="description" content="수수료·부가세·광고비까지 반영한 건당 실마진과 손익분기 ROAS, 네이버 쇼핑 SEO 기준 상품명 조합 5가지, 팔리는 상세페이지 카피 구조를 무료로 3분 만에. 회원가입 없이 브라우저에서 바로.">
+<meta name="theme-color" content="#f6f7fb">
+<meta property="og:type" content="website">
+<meta property="og:title" content="셀러메이트 | 셀러의 숫자와 문장을 3분 만에">
+<meta property="og:description" content="실마진 계산 · 손익분기 ROAS · 네이버 SEO 상품명 · 상세페이지 카피. 스마트스토어·쿠팡 셀러를 위한 무료 웹툴.">
+<meta property="og:locale" content="ko_KR">
+<meta name="robots" content="index,follow">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+
+<!-- ================================ header ================================ -->
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="./" aria-label="셀러메이트 홈">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none">
+          <path d="M4 16.5V19h16v-2.5" stroke="#fff" stroke-width="2" stroke-linecap="round"/>
+          <path d="M7 14.5V10m5 4.5V7m5 7.5V11.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
+        </svg>
+      </span>
+      <span>
+        <span class="brand-name">셀러메이트</span>
+        <span class="brand-sub">SellerMate</span>
+      </span>
+    </a>
+
+    <nav class="header-nav" aria-label="도구 선택">
+      <button class="nav-link" data-tab="margin" role="tab" aria-selected="true" aria-controls="panel-margin" id="nav-margin" type="button">실마진 계산기</button>
+      <button class="nav-link" data-tab="name" role="tab" aria-selected="false" aria-controls="panel-name" id="nav-name" type="button">상품명 빌더</button>
+      <button class="nav-link" data-tab="copy" role="tab" aria-selected="false" aria-controls="panel-copy" id="nav-copy" type="button">상세페이지 카피</button>
+    </nav>
+
+    <div class="header-actions">
+      <button class="btn btn-primary btn-sm" data-open-pro type="button">
+        <span class="tag">PRO</span><span class="btn-label">업그레이드</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================================ hero ================================ -->
+<section class="hero">
+  <div class="wrap hero-inner">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>스마트스토어 · 쿠팡 셀러를 위한 3분 도구</span>
+      <h1>수수료 떼고 <span class="grad">진짜 남는 돈</span><br>부터 확인하고 파세요.</h1>
+      <p class="hero-lead">실마진 계산, 네이버 SEO 상품명, 상세페이지 카피까지. 회원가입·설치 없이 브라우저에서 바로 쓰고, 입력값은 밖으로 나가지 않습니다.</p>
+      <div class="hero-chips">
+        <span class="chip"><span class="tick">✓</span> 무료로 바로 사용</span>
+        <span class="chip"><span class="tick">✓</span> 2026년 12월 수수료 기준</span>
+        <span class="chip"><span class="tick">✓</span> 모바일에서도 동일</span>
+      </div>
+    </div>
+
+    <div class="hero-card" aria-hidden="true">
+      <div class="hc-label">건당 순이익 · 예시</div>
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:8px">
+        <div class="hc-value">9,091<span style="font-size:16px;font-weight:700;margin-left:2px;opacity:.7">원</span></div>
+        <span class="pill-good">● 흑자</span>
+      </div>
+      <div class="hc-bar">
+        <span style="width:40%;background:#c7c2ff"></span>
+        <span style="width:13%;background:#f0b8b0"></span>
+        <span style="width:10%;background:#f5d08a"></span>
+        <span style="width:7%;background:#b9e3d3"></span>
+        <span style="width:30%;background:linear-gradient(90deg,#5b52f0,#7c3aed)"></span>
+      </div>
+      <div class="hc-row"><span>판매가 (무료배송)</span><b>29,900원</b></div>
+      <div class="hc-row"><span>플랫폼 수수료 6.63%</span><b>−1,982원</b></div>
+      <div class="hc-row"><span>부가세 (일반과세)</span><b>−927원</b></div>
+      <div class="hc-row"><span>건당 광고비</span><b>−2,500원</b></div>
+      <div class="hc-note">손익분기 ROAS 258% · 스마트스토어 일반 등급 기준</div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================ tools ================================ -->
+<main class="wrap tools">
+  <div class="tabbar" role="tablist" aria-label="셀러 도구">
+    <button class="tab" data-tab="margin" role="tab" aria-selected="true" aria-controls="panel-margin" type="button">
+      <span class="ico" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 19V5m0 14h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><path d="M7.5 15l3.5-4 3 2.5L19 8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </span>
+      <span><span class="tt">실마진 계산기</span><span class="ts">수수료·부가세·광고비 반영</span></span>
+    </button>
+    <button class="tab" data-tab="name" role="tab" aria-selected="false" aria-controls="panel-name" type="button">
+      <span class="ico" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M4 7h10M4 12h16M4 17h7" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span><span class="tt">상품명 빌더</span><span class="ts">네이버 SEO 가이드 기준</span></span>
+    </button>
+    <button class="tab" data-tab="copy" role="tab" aria-selected="false" aria-controls="panel-copy" type="button">
+      <span class="ico" aria-hidden="true">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M6 4h9l3 3v13H6z" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M9 11h6M9 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+      </span>
+      <span><span class="tt">상세페이지 카피</span><span class="ts">구조부터 문장까지</span></span>
+    </button>
+  </div>
+
+  <!-- ---------------------------- panel: margin ---------------------------- -->
+  <section class="panel" id="panel-margin" role="tabpanel" aria-labelledby="nav-margin" data-panel="margin">
+    <div class="panel-head">
+      <div>
+        <h2>실마진 &amp; 손익분기 ROAS 계산기</h2>
+        <p>결제금액에서 실제로 빠지는 돈을 모두 반영합니다. 수수료율은 2026년 12월 확인 기준입니다.</p>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-ghost btn-sm" id="m-demo" type="button">예시로 채우기</button>
+        <button class="btn btn-quiet btn-sm" id="m-reset" type="button">초기화</button>
+      </div>
+    </div>
+
+    <div class="layout">
+      <!-- 입력 -->
+      <div>
+        <div class="card">
+          <div class="card-head"><span class="card-title">판매 정보</span><span class="card-sub">1건 기준 · 예시 값</span></div>
+
+          <div class="field-row">
+            <div class="field">
+              <label class="label" for="m-price">판매가</label>
+              <div class="input-wrap"><input class="input" id="m-price" inputmode="numeric" placeholder="29,900"><span class="unit">원</span></div>
+            </div>
+            <div class="field">
+              <label class="label" for="m-cost">원가 <span class="opt">매입가·제작비</span></label>
+              <div class="input-wrap"><input class="input" id="m-cost" inputmode="numeric" placeholder="12,000"><span class="unit">원</span></div>
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="m-pack">포장·기타 변동비 <span class="opt">선택</span></label>
+            <div class="input-wrap"><input class="input" id="m-pack" inputmode="numeric" placeholder="0"><span class="unit">원</span></div>
+          </div>
+
+          <div class="field">
+            <span class="label">배송비 설정</span>
+            <div class="seg" role="radiogroup" aria-label="배송비 설정">
+              <input type="radio" name="shipmode" id="ship-free" value="free"><label for="ship-free">무료배송</label>
+              <input type="radio" name="shipmode" id="ship-paid" value="paid"><label for="ship-paid">유료배송</label>
+              <input type="radio" name="shipmode" id="ship-cond" value="conditional"><label for="ship-cond">조건부 무료</label>
+            </div>
+          </div>
+
+          <div class="subblock" id="blk-ship-paid" hidden>
+            <div class="field" style="margin-bottom:0">
+              <label class="label" for="m-shipcust">고객이 내는 배송비</label>
+              <div class="input-wrap"><input class="input" id="m-shipcust" inputmode="numeric" placeholder="3,000"><span class="unit">원</span></div>
+              <p class="hint">Npay 수수료는 이 배송비에도 붙습니다.</p>
+            </div>
+          </div>
+
+          <div class="subblock" id="blk-ship-cond" hidden>
+            <div class="field-row">
+              <div class="field">
+                <label class="label" for="m-threshold">무료 기준 금액</label>
+                <div class="input-wrap"><input class="input" id="m-threshold" inputmode="numeric" placeholder="30,000"><span class="unit">원</span></div>
+              </div>
+              <div class="field">
+                <label class="label" for="m-shipcust2">미만일 때 배송비</label>
+                <div class="input-wrap"><input class="input" id="m-shipcust2" inputmode="numeric" placeholder="3,000"><span class="unit">원</span></div>
+              </div>
+            </div>
+            <p class="hint" style="margin-top:0">기준 금액 이상 주문이면 배송비를 받지 않는 것으로 계산합니다.</p>
+          </div>
+
+          <div class="field" style="margin-bottom:0">
+            <label class="label" for="m-courier">내가 내는 택배비 <span class="opt">왕복·포장 포함</span></label>
+            <div class="input-wrap"><input class="input" id="m-courier" inputmode="numeric" placeholder="3,000"><span class="unit">원</span></div>
+            <p class="hint">고객이 배송비를 내도 실제 택배비는 판매자가 부담합니다.</p>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span class="card-title">판매 채널 · 수수료</span><span class="card-sub" id="m-fee-note">자동</span></div>
+
+          <div class="chips" role="radiogroup" aria-label="판매 채널">
+            <input type="radio" name="channel" id="ch-ss" value="smartstore"><label for="ch-ss">스마트스토어<span class="mini">기본</span></label>
+            <input type="radio" name="channel" id="ch-bs" value="brandstore"><label for="ch-bs">브랜드스토어<span class="mini">4%</span></label>
+            <input type="radio" name="channel" id="ch-cp" value="coupang"><label for="ch-cp">쿠팡<span class="mini">카테고리</span></label>
+            <input type="radio" name="channel" id="ch-cu" value="custom"><label for="ch-cu">직접 입력<span class="mini">기타</span></label>
+          </div>
+
+          <div class="subblock" id="blk-ss" style="margin-top:12px">
+            <div class="field">
+              <label class="label" for="m-npay">네이버페이 매출 등급</label>
+              <select class="select" id="m-npay"></select>
+              <p class="hint">내 등급은 스마트스토어센터 › 정산관리 › 정산내역의 <b>나의 수수료 정보</b>에서 확인합니다.</p>
+            </div>
+            <div class="field" style="margin-bottom:0">
+              <span class="label">주문 유입 경로</span>
+              <div class="seg" role="radiogroup" aria-label="주문 유입 경로">
+                <input type="radio" name="salepath" id="sp-naver" value="naver"><label for="sp-naver">네이버 유입 3%</label>
+                <input type="radio" name="salepath" id="sp-mkt" value="marketing"><label for="sp-mkt">마케팅·광고 1%</label>
+              </div>
+              <p class="hint">마케팅 링크·파워링크·쇼핑검색광고로 들어온 주문은 판매수수료가 1%입니다.</p>
+            </div>
+          </div>
+
+          <div class="subblock" id="blk-cp" style="margin-top:12px" hidden>
+            <div class="field">
+              <label class="label" for="m-cat">쿠팡 카테고리</label>
+              <select class="select" id="m-cat"></select>
+            </div>
+            <label class="check"><input type="checkbox" id="m-payfee"> 결제수수료 2.9% 별도 표기</label>
+            <p class="hint">쿠팡 공식 요율표는 결제수수료를 판매수수료에 포함해 안내합니다. 정산 명세서에 결제수수료가 따로 찍히는 경우에만 체크하세요. 표시 요율은 부가세 별도라 실제 차감액은 1.1배입니다.</p>
+          </div>
+
+          <div class="subblock" id="blk-custom" style="margin-top:12px" hidden>
+            <div class="field-row">
+              <div class="field">
+                <label class="label" for="m-rate1">상품금액 기준</label>
+                <div class="input-wrap"><input class="input" id="m-rate1" inputmode="decimal" placeholder="5"><span class="unit">%</span></div>
+              </div>
+              <div class="field">
+                <label class="label" for="m-rate2">결제금액 기준</label>
+                <div class="input-wrap"><input class="input" id="m-rate2" inputmode="decimal" placeholder="0"><span class="unit">%</span></div>
+              </div>
+            </div>
+            <p class="hint" style="margin-top:0">정산내역에서 실제로 빠지는 비율을 넣으세요. 부가세 포함 값으로 계산합니다.</p>
+          </div>
+
+          <div class="field" style="margin-top:12px;margin-bottom:0">
+            <label class="label" for="m-extra">추가 수수료 <span class="opt">가격비교·라이브 등</span></label>
+            <div class="input-wrap"><input class="input" id="m-extra" inputmode="decimal" placeholder="0"><span class="unit">%</span></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span class="card-title">부가세</span><span class="card-sub" id="m-vat-note">—</span></div>
+          <div class="seg" role="radiogroup" aria-label="과세 유형">
+            <input type="radio" name="vattype" id="vt-general" value="general"><label for="vt-general">일반과세</label>
+            <input type="radio" name="vattype" id="vt-simple" value="simple"><label for="vt-simple">간이과세</label>
+            <input type="radio" name="vattype" id="vt-exempt" value="exempt"><label for="vt-exempt">면세</label>
+          </div>
+          <div class="subblock" id="blk-simple" style="margin-top:12px" hidden>
+            <div class="field" style="margin-bottom:0">
+              <label class="label" for="m-simplerate">업종 부가율</label>
+              <select class="select" id="m-simplerate"></select>
+              <p class="hint">간이과세는 매입세액 공제가 없어, 마진이 낮은 상품은 일반과세보다 손해일 수 있습니다.</p>
+            </div>
+          </div>
+          <p class="hint" id="m-vat-hint">일반과세는 매출세액에서 매입세액을 뺀 금액을 냅니다. 원가·배송비·광고비가 부가세 포함(세금계산서 발급)이라고 가정합니다.</p>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span class="card-title">광고비 &amp; 목표</span></div>
+          <div class="field">
+            <span class="label">광고비 입력 방식</span>
+            <div class="seg" role="radiogroup" aria-label="광고비 입력 방식">
+              <input type="radio" name="admode" id="ad-unit" value="unit"><label for="ad-unit">건당</label>
+              <input type="radio" name="admode" id="ad-monthly" value="monthly"><label for="ad-monthly">월 광고비</label>
+            </div>
+          </div>
+          <div class="subblock" id="blk-ad-unit" style="margin-top:12px">
+            <div class="field" style="margin-bottom:0">
+              <label class="label" for="m-ad">건당 광고비</label>
+              <div class="input-wrap"><input class="input" id="m-ad" inputmode="numeric" placeholder="2,500"><span class="unit">원</span></div>
+              <p class="hint">광고비 ÷ 광고로 발생한 주문 수로 계산하세요. 광고를 안 하면 0.</p>
+            </div>
+          </div>
+          <div class="subblock" id="blk-ad-monthly" style="margin-top:12px" hidden>
+            <div class="field-row">
+              <div class="field">
+                <label class="label" for="m-admonthly">월 광고비</label>
+                <div class="input-wrap"><input class="input" id="m-admonthly" inputmode="numeric" placeholder="300,000"><span class="unit">원</span></div>
+              </div>
+              <div class="field">
+                <label class="label" for="m-orders">광고 주문 수</label>
+                <div class="input-wrap"><input class="input" id="m-adorders" inputmode="numeric" placeholder="100"><span class="unit">건</span></div>
+              </div>
+            </div>
+          </div>
+          <div class="field" style="margin-bottom:0">
+            <label class="label" for="m-target">목표 마진율</label>
+            <div class="input-wrap"><input class="input" id="m-target" inputmode="decimal" placeholder="15"><span class="unit">%</span></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 결과 -->
+      <div aria-live="polite">
+        <div class="kpi-main">
+          <div class="km-top">
+            <span class="km-label">건당 순이익</span>
+            <span class="km-badge" id="r-badge" data-t="good">흑자</span>
+          </div>
+          <div class="km-value"><span id="r-net">0</span><span class="won">원</span></div>
+          <div class="km-sub" id="r-sub">값을 입력하면 바로 계산됩니다.</div>
+          <div class="km-bars" id="r-bar"></div>
+          <div class="km-legend" id="r-legend"></div>
+        </div>
+
+        <div id="r-alert"></div>
+
+        <div class="kpi-grid">
+          <div class="kpi">
+            <div class="k-label">손익분기 광고비</div>
+            <div class="k-value"><span id="r-bep-ad">0</span><small>원</small></div>
+            <div class="k-note">이 이상 쓰면 적자</div>
+          </div>
+          <div class="kpi">
+            <div class="k-label">손익분기 ROAS</div>
+            <div class="k-value"><span id="r-bep-roas">—</span><small>%</small></div>
+            <div class="k-note">이보다 높아야 이익</div>
+          </div>
+          <div class="kpi">
+            <div class="k-label">목표 ROAS <span style="font-weight:600;color:var(--ink-4)" id="r-target-label">15%</span></div>
+            <div class="k-value"><span id="r-target-roas">—</span><small>%</small></div>
+            <div class="k-note">목표 마진 유지 기준</div>
+          </div>
+          <div class="kpi">
+            <div class="k-label">최대 허용 CPA</div>
+            <div class="k-value"><span id="r-max-cpa">0</span><small>원</small></div>
+            <div class="k-note">건당 광고비 상한</div>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="card-head">
+            <span class="card-title">비용 구조</span>
+            <span class="card-sub">결제금액 기준</span>
+          </div>
+          <div class="cost-list" id="r-costs"></div>
+        </div>
+
+        <div class="card" style="margin-top:16px">
+          <div class="card-head">
+            <span class="card-title">가격대별 시뮬레이션</span>
+            <span class="card-sub">행을 누르면 적용됩니다</span>
+          </div>
+          <div id="r-bep-strip" style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:12px"></div>
+          <div class="table-wrap">
+            <table class="sim">
+              <thead>
+                <tr><th>판매가</th><th>순이익</th><th>마진율</th><th>손익분기 ROAS</th></tr>
+              </thead>
+              <tbody id="r-rows"></tbody>
+            </table>
+          </div>
+          <p class="hint" id="r-sim-note" style="margin-top:10px">광고비·원가·배송 조건은 그대로 두고 판매가만 바꾼 결과입니다.</p>
+
+          <details class="more">
+            <summary>계산 근거와 수수료 출처 보기</summary>
+            <div class="formula">
+              <div>· 결제금액 = 판매가 + 고객 부담 배송비</div>
+              <div>· 수수료 = Npay 수수료(결제금액 × 등급별 요율) + 판매수수료(상품금액 × 3% 또는 1%)</div>
+              <div>· 일반과세 부가세 = (결제금액 − 원가 − 택배비 − 포장비 − 광고비 − 수수료 공급가액) ÷ 11</div>
+              <div>· 건당 순이익 = 결제금액 − 원가 − 택배비 − 포장비 − 수수료 − 부가세 − 광고비</div>
+              <div>· 손익분기 ROAS = <code>결제금액 ÷ 광고 전 이익 × 100</code></div>
+              <div>· 목표 ROAS = <code>100 ÷ (광고 전 이익률 − 목표 마진율) × 100</code></div>
+              <div>· 손익분기 판매가·목표 마진 판매가는 위 조건을 그대로 두고 역산한 값입니다.</div>
+            </div>
+            <ul class="src-list">
+              <li>스마트스토어 판매수수료·Npay 수수료: <a href="https://help.sell.smartstore.naver.com/faq/content.help?faqId=15759" target="_blank" rel="noopener noreferrer">스마트스토어 고객센터</a> (2025-06-02 개편, Npay는 2025-10-01 결제분부터)</li>
+              <li>쿠팡 카테고리·결제수수료: <a href="https://cloud.mkt.coupang.com/Fee-Table" target="_blank" rel="noopener noreferrer">쿠팡 판매수수료 표</a> · WING 공지</li>
+              <li>반품·교환 배송비, 솔루션 사용료, 월 고정비는 포함하지 않았습니다.</li>
+            </ul>
+          </details>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------- panel: name ---------------------------- -->
+  <section class="panel" id="panel-name" role="tabpanel" aria-labelledby="nav-name" data-panel="name" hidden>
+    <div class="panel-head">
+      <div>
+        <h2>스마트스토어 SEO 상품명 빌더</h2>
+        <p>네이버 쇼핑 상품명 가이드의 권장 순서(브랜드 → 유형 → 스펙)로 조합하고, 50자·금지어·중복 단어를 자동 점검합니다.</p>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-ghost btn-sm" id="n-demo" type="button">예시로 채우기</button>
+        <button class="btn btn-quiet btn-sm" id="n-reset" type="button">초기화</button>
+      </div>
+    </div>
+
+    <div class="layout">
+      <div>
+        <div class="card">
+          <div class="card-head"><span class="card-title">키워드 입력</span><span class="card-sub">필수 1개</span></div>
+
+          <div class="field">
+            <label class="label" for="n-main">메인 키워드 <span class="opt">필수</span></label>
+            <input class="input" id="n-main" placeholder="무선 핸디 청소기">
+            <p class="hint">고객이 실제로 검색하는 대표 명사. 상품명 앞쪽에 한 번만 넣습니다.</p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="n-subs">서브 키워드 <span class="opt">쉼표로 구분 · 최대 4개</span></label>
+            <input class="input" id="n-subs" placeholder="차량용, 원룸, 미니">
+            <p class="hint">동의어·유의어는 네이버가 자동 처리하므로 겹쳐 쓰지 마세요.</p>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label class="label" for="n-brand">브랜드 / 제조사</label>
+              <input class="input" id="n-brand" placeholder="클린업">
+            </div>
+            <div class="field">
+              <label class="label" for="n-model">모델명</label>
+              <input class="input" id="n-model" placeholder="CU-200">
+            </div>
+          </div>
+
+          <div class="field">
+            <label class="label" for="n-type">상품 유형 <span class="opt">선택</span></label>
+            <input class="input" id="n-type" placeholder="핸디청소기">
+            <p class="hint">상품명에 이미 들어 있으면 자동으로 중복을 제거합니다.</p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="n-specs">핵심 스펙 · 용도 <span class="opt">쉼표로 구분</span></label>
+            <input class="input" id="n-specs" placeholder="12000Pa, 1.2kg, 화이트">
+            <p class="hint">숫자에는 단위를 꼭 붙이세요. 500ml · 2kg · 10개처럼.</p>
+          </div>
+
+          <div class="field" style="margin-bottom:0">
+            <label class="label" for="n-target">타깃 <span class="opt">선택</span></label>
+            <input class="input" id="n-target" placeholder="1인 가구">
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span class="card-title">네이버 상품명 가이드</span></div>
+          <ul class="src-list" style="margin-top:0">
+            <li>권장 순서: <b>브랜드 → 시리즈 → 모델명 → 상품 유형 → 색상 → 소재 → 수량 → 사이즈 → 스펙</b></li>
+            <li>길이: 50자 내외 권장 (최대 100자). 50자를 넘으면 어뷰징 판정 가능성이 높아집니다.</li>
+            <li>금지: 중복 단어, 셀러·쇼핑몰명, 배송·할인·이벤트 문구, 한글·영문 외 문자, 일부 특수문자</li>
+            <li>허용 기호: ( ) - · [ ] / &amp; + , ~ .</li>
+          </ul>
+          <p class="hint" style="margin-top:10px">출처: <a href="https://safety.shopping.naver.com/operation/usage/store/seoguide" target="_blank" rel="noopener noreferrer" style="color:var(--primary-ink)">네이버 쇼핑 상품검색 SEO 가이드</a></p>
+        </div>
+      </div>
+
+      <div aria-live="polite">
+        <div id="n-issues"></div>
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">추천 상품명 5가지</span>
+            <span class="card-sub" id="n-summary">—</span>
+          </div>
+          <div id="n-results">
+            <div class="result-empty">
+              <div style="font-size:26px">🏷️</div>
+              <div>메인 키워드를 입력하면 조합 5가지가 바로 나옵니다.</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <span class="card-title">정리된 키워드 세트</span>
+            <button class="btn btn-ghost btn-sm" id="n-copy-kw" type="button">전체 복사</button>
+          </div>
+          <div class="kw-set" id="n-kw"><span class="hint">입력하면 사용할 단어만 정리해 보여 줍니다.</span></div>
+          <p class="hint" style="margin-top:10px">태그·속성 항목에도 같은 단어를 넣어야 검색 적합도가 올라갑니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ---------------------------- panel: copy ---------------------------- -->
+  <section class="panel" id="panel-copy" role="tabpanel" aria-labelledby="nav-copy" data-panel="copy" hidden>
+    <div class="panel-head">
+      <div>
+        <h2>팔리는 상세페이지 카피 구조</h2>
+        <p>후킹 헤드라인부터 문제 공감, 장점, FAQ, 구매 유도까지. 구조를 잡고 문장을 뽑습니다.</p>
+      </div>
+      <div style="display:flex;gap:8px">
+        <button class="btn btn-ghost btn-sm" id="c-demo" type="button">예시로 채우기</button>
+        <button class="btn btn-quiet btn-sm" id="c-reset" type="button">초기화</button>
+      </div>
+    </div>
+
+    <div class="layout">
+      <div>
+        <div class="card">
+          <div class="card-head"><span class="card-title">상품 정보</span><span class="card-sub">상품명 필수</span></div>
+
+          <div class="field">
+            <label class="label" for="c-product">상품명</label>
+            <input class="input" id="c-product" placeholder="클린업 무선 핸디 청소기 CU-200">
+          </div>
+          <div class="field">
+            <label class="label" for="c-target">타깃 고객</label>
+            <input class="input" id="c-target" placeholder="혼자 사는 20대 직장인">
+            <p class="hint">누가, 어떤 상황에서 사는지 구체적으로 쓸수록 문장이 좋아집니다.</p>
+          </div>
+
+          <div class="field">
+            <label class="label" for="c-b1">핵심 장점 1</label>
+            <input class="input" id="c-b1" placeholder="1.2kg 초경량">
+          </div>
+          <div class="field">
+            <label class="label" for="c-b2">핵심 장점 2</label>
+            <input class="input" id="c-b2" placeholder="15분 충전으로 40분 사용">
+          </div>
+          <div class="field">
+            <label class="label" for="c-b3">핵심 장점 3 <span class="opt">선택</span></label>
+            <input class="input" id="c-b3" placeholder="헤파필터 탑재">
+          </div>
+
+          <div class="field">
+            <label class="label" for="c-situations">사용 상황 <span class="opt">쉼표로 구분 · 선택</span></label>
+            <input class="input" id="c-situations" placeholder="출근 전 5분, 주말 대청소, 캠핑">
+          </div>
+
+          <div class="field-row">
+            <div class="field" style="margin-bottom:0">
+              <label class="label" for="c-band">가격대</label>
+              <select class="select" id="c-band"></select>
+            </div>
+            <div class="field" style="margin-bottom:0">
+              <span class="label">말투</span>
+              <div class="seg" role="radiogroup" aria-label="말투">
+                <input type="radio" name="tone" id="tn-f" value="friendly"><label for="tn-f">친근</label>
+                <input type="radio" name="tone" id="tn-t" value="trust"><label for="tn-t">전문</label>
+                <input type="radio" name="tone" id="tn-p" value="premium"><label for="tn-p">프리미엄</label>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head"><span class="card-title">쓰는 순서</span></div>
+          <ul class="src-list" style="margin-top:0">
+            <li>1번(대표 이미지)과 2번(한 줄 가치 제안)을 먼저 정합니다.</li>
+            <li>3~5번에서 문제 → 해결을 보여 주고, 6~8번에 장점과 사용 장면을 둡니다.</li>
+            <li>9~10번에 스펙·구성을, 11번에 배송·교환, 12번에 구매 유도를 둡니다.</li>
+            <li>[ ] 안의 값은 실제 정보로 바꿔 주세요. 그대로 쓰면 신뢰를 잃습니다.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div aria-live="polite">
+        <div class="copy-toolbar">
+          <button class="btn btn-primary btn-sm" id="c-copy-all" type="button">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2" stroke="currentColor" stroke-width="2"/><path d="M6 15H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v1" stroke="currentColor" stroke-width="2"/></svg>
+            기획안 전체 복사
+          </button>
+          <button class="btn btn-ghost btn-sm" id="c-download" type="button">텍스트로 저장</button>
+        </div>
+        <div id="c-output">
+          <div class="card">
+            <div class="result-empty">
+              <div style="font-size:26px">✍️</div>
+              <div>상품명을 입력하면 9개 섹션 기획안이 생성됩니다.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<!-- ================================ pro ================================ -->
+<section class="wrap">
+  <div class="pro-band">
+    <div class="pro-inner">
+      <div>
+        <h2>Pro로 상세페이지 세트까지 한 번에</h2>
+        <p>매번 처음부터 쓰지 마세요. 검증된 구조와 문장을 그대로 가져다 쓰면 됩니다.</p>
+        <div class="pro-list">
+          <div><span class="pm">✓</span> 헤드라인 10안 + 광고 카피 5세트(제목 15자·설명 45자 자동)</div>
+          <div><span class="pm">✓</span> 상세페이지 이미지 컷 12장 구성안 · 촬영 가이드</div>
+          <div><span class="pm">✓</span> 리뷰 요청·재구매·배송 안내 문자 템플릿</div>
+          <div><span class="pm">✓</span> 카테고리별 카피 팩 계속 추가</div>
+        </div>
+      </div>
+      <div class="pro-price">
+        <div class="pp-label">Pro 이용권 (예정)</div>
+        <div class="pp-value">9,900<span>원 / 월</span></div>
+        <div class="pp-note">가격·구성은 출시 시 확정 · 결제 링크로 바로 이용</div>
+        <button class="btn btn-block" data-open-pro type="button">Pro 시작하기</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================ footer ================================ -->
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-top">
+      <div style="display:grid;gap:6px">
+        <span class="footer-brand">
+          <span class="brand-mark" style="width:22px;height:22px;border-radius:6px" aria-hidden="true">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M4 16.5V19h16v-2.5" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M7 14.5V10m5 4.5V7m5 7.5V11.5" stroke="#fff" stroke-width="2.8" stroke-linecap="round"/></svg>
+          </span>
+          셀러메이트 · SellerMate
+        </span>
+        <span id="footer-note">수수료 기준 2026-12-13 확인 · 정확한 금액은 판매자센터에서 확인하세요.</span>
+      </div>
+      <div class="footer-links">
+        <button type="button" data-open-info="terms">이용약관</button>
+        <button type="button" data-open-info="privacy">개인정보처리방침</button>
+        <button type="button" data-open-info="contact">문의</button>
+      </div>
+    </div>
+    <p class="disclaimer">
+      <b>참고용 안내.</b> 본 계산기는 이해를 돕기 위한 추정치입니다. 실제 정산 금액은 판매자 등급·카테고리·유입 경로·할인·쿠폰·반품에 따라 달라질 수 있습니다.
+      정확한 수수료는 스마트스토어센터 › 정산관리, 쿠팡 WING › 정산에서 확인하세요. 부가세는 원가·배송비·광고비가 세금계산서 발급 대상(부가세 포함)이라고 가정해 계산합니다.
+      입력한 값은 브라우저 안에서만 계산되며 서버로 전송되지 않습니다.
+    </p>
+  </div>
+</footer>
+
+<!-- ================================ modal / toast ================================ -->
+<div class="modal-backdrop" id="pro-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="pro-title">
+    <h3 id="pro-title">Pro 준비 중입니다</h3>
+    <p>결제 링크(래피드)가 연결되면 이 버튼에서 바로 이용할 수 있습니다. 지금은 무료 기능을 그대로 쓰실 수 있어요.</p>
+    <div class="field">
+      <label class="label" for="pro-code">이용 코드가 있으신가요?</label>
+      <input class="input" id="pro-code" placeholder="코드를 입력하세요">
+      <p class="hint" id="pro-code-msg">결제 후 받은 코드를 넣으면 Pro 섹션이 열립니다.</p>
+    </div>
+    <div class="modal-foot">
+      <button class="btn btn-ghost btn-block" data-close-modal type="button">닫기</button>
+      <button class="btn btn-primary btn-block" id="pro-code-btn" type="button">코드 적용</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" id="info-modal" hidden>
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="info-title">
+    <h3 id="info-title">안내</h3>
+    <p id="info-body"></p>
+    <div class="modal-foot">
+      <button class="btn btn-ghost btn-block" data-close-modal type="button">닫기</button>
+    </div>
+  </div>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"><span id="toast-msg"></span></div>
+
+<script src="assets/core.js"></script>
+<script src="assets/app.js"></script>
+</body>
+</html>
