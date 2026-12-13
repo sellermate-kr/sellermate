@@ -43,6 +43,21 @@
     toastTimer = setTimeout(function () { el.removeAttribute('data-show'); }, 2200);
   }
 
+  /* --------------------------- analytics (GA4) --------------------------- */
+  // gtag.js가 없거나(차단·오프라인) 오류가 나도 화면 동작은 그대로 유지합니다.
+  function track(name, params) {
+    try {
+      if (typeof window.gtag === 'function') window.gtag('event', name, params || {});
+    } catch (e) { /* 분석 스크립트 오류는 무시 */ }
+  }
+  // 같은 화면(방문)에서 한 기능을 여러 번 써도 이벤트는 한 번만 보냅니다.
+  var trackedOnce = {};
+  function trackOnce(name, params) {
+    if (trackedOnce[name]) return;
+    trackedOnce[name] = true;
+    track(name, params);
+  }
+
   function copyText(text) {
     if (!text) return;
     var done = function () { toast('복사했습니다. 붙여넣기 하세요.'); };
@@ -396,6 +411,7 @@
         STATE.margin[pair[1]] = num(el.value);
         renderMargin();
         saveSoon();
+        trackOnce('margin_calculate', { channel: STATE.margin.channel });
       });
     });
 
@@ -406,6 +422,7 @@
         STATE.margin.shipToCustomer = num(el.value);
         renderMargin();
         saveSoon();
+        trackOnce('margin_calculate', { channel: STATE.margin.channel });
       });
     });
 
@@ -441,6 +458,7 @@
       renderMargin();
       save();
       toast('예시 값을 넣었습니다.');
+      trackOnce('margin_calculate', { channel: STATE.margin.channel });
     });
 
     $('m-reset').addEventListener('click', function () {
@@ -566,11 +584,13 @@
         STATE.name[p[1]] = el.value;
         renderNames();
         saveSoon();
+        if (String(STATE.name.main || '').trim()) trackOnce('seo_check', {});
       });
     });
     $('n-demo').addEventListener('click', function () {
       STATE.name = { main: '무선 핸디 청소기', subs: '차량용, 원룸, 미니', brand: '클린업', model: 'CU-200', type: '핸디청소기', specs: '12000Pa, 1.2kg, 화이트', target: '1인 가구' };
       writeNameInputs(); renderNames(); save(); toast('예시 키워드를 넣었습니다.');
+      trackOnce('seo_check', {});
     });
     $('n-reset').addEventListener('click', function () {
       STATE.name = Object.assign({}, NAME_BLANK);
@@ -695,16 +715,23 @@
         STATE.copy[p[1]] = el.value;
         renderCopy();
         saveSoon();
+        if (String(STATE.copy.product || '').trim()) trackOnce('copy_generate', { tone: STATE.copy.tone || 'friendly' });
       });
     });
     $('c-band').addEventListener('change', function () { STATE.copy.priceBand = this.value; renderCopy(); saveSoon(); });
     $$('input[name="tone"]').forEach(function (input) {
-      input.addEventListener('change', function () { STATE.copy.tone = input.value; renderCopy(); saveSoon(); });
+      input.addEventListener('change', function () {
+        STATE.copy.tone = input.value;
+        renderCopy();
+        saveSoon();
+        if (String(STATE.copy.product || '').trim()) trackOnce('copy_generate', { tone: STATE.copy.tone });
+      });
     });
 
     $('c-demo').addEventListener('click', function () {
       STATE.copy = { product: '클린업 무선 핸디 청소기 CU-200', target: '혼자 사는 20대 직장인', b1: '1.2kg 초경량', b2: '15분 충전으로 40분 사용', b3: '헤파필터 탑재', situations: '출근 전 5분, 주말 대청소, 캠핑', priceBand: 'b2', tone: 'trust' };
       writeCopyInputs(); renderCopy(); save(); toast('예시 상품으로 채웠습니다.');
+      trackOnce('copy_generate', { tone: STATE.copy.tone });
     });
     $('c-reset').addEventListener('click', function () {
       STATE.copy = Object.assign({}, COPY_BLANK);
@@ -725,7 +752,9 @@
 
   /* =============================== modal / global =============================== */
 
-  function openPro() {
+  function openPro(source) {
+    // 어느 위치의 Pro 버튼을 눌렀는지 GA4로 보냅니다(결제 링크 유무 포함).
+    track('pro_cta_click', { cta_source: source || 'other', checkout_link: !!CONFIG.proUrl });
     if (CONFIG.proUrl) {
       window.open(CONFIG.proUrl, '_blank', 'noopener');
       return;
@@ -734,9 +763,17 @@
     setTimeout(function () { $('pro-code').focus(); }, 30);
   }
 
+  // Pro 버튼이 어느 영역에 있는지 구분합니다.
+  function proSource(el) {
+    if (el.closest('.lock-overlay')) return 'locked_overlay';
+    if (el.closest('.pro-band')) return 'pro_band';
+    if (el.closest('.site-header')) return 'header';
+    return 'other';
+  }
+
   var INFO = {
     terms: '이용약관은 결제 연동과 함께 게시할 예정입니다. 현재는 무료 기능만 제공하며, 계산 결과는 참고용 추정치입니다.',
-    privacy: '입력값은 사용자의 브라우저(localStorage)에만 저장되고 서버로 전송되지 않습니다. 브라우저 저장소를 지우면 입력값도 함께 삭제됩니다. 광고·분석 스크립트는 넣지 않았습니다.',
+    privacy: '입력값(판매가·원가·상품명 등)은 사용자의 브라우저(localStorage)에만 저장되고 서버로 전송되지 않습니다. 브라우저 저장소를 지우면 입력값도 함께 삭제됩니다. 방문 통계는 Google Analytics로 수집하며, 이때 쿠키가 사용됩니다. Google의 데이터 처리 방식은 policies.google.com/technologies/partner-sites 에서 확인할 수 있습니다.',
     contact: '문의 채널은 결제 연동과 함께 열 예정입니다. 그동안은 사용 중 불편한 점을 메모해 두시면 반영하겠습니다.'
   };
 
@@ -752,7 +789,7 @@
         if (copyStore[key]) copyText(copyStore[key]);
         return;
       }
-      if (e.target.closest('[data-open-pro]')) { openPro(); return; }
+      if (e.target.closest('[data-open-pro]')) { openPro(proSource(e.target.closest('[data-open-pro]'))); return; }
       if (e.target.closest('[data-close-modal]')) { closeModals(); return; }
       var infoBtn = e.target.closest('[data-open-info]');
       if (infoBtn) {
@@ -773,12 +810,15 @@
     $('pro-code-btn').addEventListener('click', function () {
       var code = ($('pro-code').value || '').trim().toUpperCase();
       if (CONFIG.proCodes.indexOf(code) >= 0) {
+        // 코드 값 자체는 전송하지 않고 성공 여부만 보냅니다.
+        track('pro_code_submit', { result: 'success' });
         STATE.pro = true;
         save();
         closeModals();
         renderCopy();
         toast('Pro가 열렸습니다. 확장 세트를 확인하세요.');
       } else {
+        track('pro_code_submit', { result: 'fail', code_provided: !!code });
         $('pro-code-msg').textContent = '코드가 맞지 않습니다. 결제 후 받은 코드를 다시 확인해 주세요.';
         $('pro-code-msg').style.color = 'var(--danger)';
       }
